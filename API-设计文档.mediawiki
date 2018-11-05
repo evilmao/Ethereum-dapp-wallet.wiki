@@ -1,8 +1,7 @@
 = 区块链电子钱包接口API =
 
 Base on ethererum blockchain Dapp Wallet '''[https://github.com/evilmao/Ethereum-dapp-wallet/tree/master/go/src/platform github]'''
-                                                                                                                    
-                                                                                                                 __TOC__
+                                                                                                                    __TOC__
 
 {|
 ! 日期
@@ -268,25 +267,17 @@ Base on ethererum blockchain Dapp Wallet '''[https://github.com/evilmao/Ethereum
 https:// 192.168.0.147:80/wallet?timestamp=2013-01-01 08:08:08&amp;method= CreateAccount&amp;app''id=5174&amp;sign''type=RSA2&amp;sign=ERITJKEIJKJHKKKKKKKHJEREEEEEEEEEEE&amp;version=1.0&amp;charset=GBK
 
  {
-
-“ username”:“Test123”,
-
-“ usertype”:“ENTERPRISE”
-
+    “username”:“Test123”,
+    “usertype”:“ENTERPRISE”
  }
 
 === 响应示例 ===
 
-{
-
- “code”: “10000”,
-
- “msg”: “Success”,
-
- “account”: “0x99A3417b2FCa03aaF1F36f4bC7e6fdD8639B600f”,
-
- “password”: “Test1234”
-
+ {
+   “code”: “10000”,
+   “msg”: “Success”,
+   “account”: “0x99A3417b2FCa03aaF1F36f4bC7e6fdD8639B600f”,
+   “password”: “Test1234”
 } 
 
 == 3.2转账接口 ==
@@ -455,23 +446,16 @@ https:// 192.168.0.147:80/wallet?timestamp=2013-01-01 08:08:08&amp;method= Creat
 https:// 192.168.0.147:80/wallet?timestamp=2013-01-01 08:08:08&amp;method=TransferAccounts&amp;app''id=5174&amp;sign''type=RSA2&amp;sign=ERITJKEIJKJHKKKKKKKHJEREEEEEEEEEEE&amp;version=1.0&amp;charset=GBK
 
  {
-
-“SourceUser”:“Test123”,
-
-“DestUser”:“Test456”,
-
-“TransferAmount”:“88.88”
-
+    “SourceUser”:“Test123”,
+    “DestUser”:“Test456”,
+    “TransferAmount”:“88.88”
  }
 
 === 响应示例 ===
 
 {
-
- “code”: “10000”,
-
- “msg”: “Success”
-
+     “code”: “10000”,
+     “msg”: “Success”
 } 
 
  
@@ -647,11 +631,8 @@ https:// 192.168.0.147:80/wallet?timestamp=2013-01-01 08:08:08&amp;method=Transf
 https:// 192.168.0.147:80/wallet?timestamp=2013-01-01 08:08:08&amp;method= CreateAccount&amp;app''id=5174&amp;sign''type=RSA2&amp;sign=ERITJKEIJKJHKKKKKKKHJEREEEEEEEEEEE&amp;version=1.0&amp;charset=GBK
 
  {
-
-“ username”:“Test123”,
-
-“ usertype”:“ENTERPRISE”
-
+    “username”:“Test123”,
+    “usertype”:“ENTERPRISE”
  }
 
 === 响应示例 ===
@@ -659,13 +640,9 @@ https:// 192.168.0.147:80/wallet?timestamp=2013-01-01 08:08:08&amp;method= Creat
 {
 
  “code”: “10000”,
-
  “msg”: “Success”,
-
  “balance”: “0x99A3417b2FCa03aaF1F36f4bC7e6fdD8639B600f”,
-
  “type”: “ether”
-
 } 
 
 == 3.4提现接口 ==
@@ -933,11 +910,8 @@ https://192.168.0.191:12306/wallet?&amp;method=Withdraw
 === 响应示例 ===
 
 '''{'''
-
- '''“code”*'''*:** '''“20005”*'''*,**
-
+ '''ode”*'''*:** '''“20005”*'''*,**
  '''“msg”*'''*:** '''“*'''*Success''''''“'''''',**
-
 '''}''' 
 
 == 4、报文错误码 ==
